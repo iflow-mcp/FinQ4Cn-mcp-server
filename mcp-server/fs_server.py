@@ -469,6 +469,10 @@ async def data_visualization(code: str) -> str:
     return repl.data_visualization(code)
 
 # Start the MCP server
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     print(f"ASkare Stocks MCP Server starting...")
     mcp.run()
+
+if __name__ == "__main__":
+    main()

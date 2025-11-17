@@ -1,0 +1,7 @@
+[2025-11-17 12:04:37] [START] 开始处理项目: FinQ4Cn-mcp-server
+[2025-11-17 12:04:37] [SUCCESS] Fork和克隆完成
+[2025-11-17 12:05:10] [INFO] 项目类型:Python FastMCP项目,无pyproject.toml
+[2025-11-17 12:05:37] [SUCCESS] 创建pyproject.toml配置文件
+[2025-11-17 12:06:01] [SUCCESS] 修改fs_server.py添加main入口
+[2025-11-17 12:06:16] [SUCCESS] 构建成功
+[2025-11-17 12:07:43] [SUCCESS] 本地测试成功,发现13个工具
